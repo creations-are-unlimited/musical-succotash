@@ -3,7 +3,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "inn-courtesy-controversial-oclc.trycloudflare.com/$1",
+      "dest": "https://inn-courtesy-controversial-oclc.trycloudflare.com/$1",
       "transforms": [
         {
           "type": "request.headers",
